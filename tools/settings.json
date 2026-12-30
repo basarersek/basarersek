@@ -1,0 +1,186 @@
+{
+  "themes": {
+    "dark": {
+      "soft": "#c4c4c4",
+      "ink": "#f0f0f0"
+    }
+  },
+  "banner": {
+    "width": 1640,
+    "height": 560,
+    "radius": 56,
+    "ratio": 2,
+    "moment": 16,
+    "background": {
+      "dark": "#050505",
+      "light": "#efece6"
+    },
+    "encoding": {
+      "quality": 70,
+      "speed": 6
+    },
+    "loop": {
+      "seconds": 24,
+      "backgroundFps": 30,
+      "turns": {
+        "flow": 1,
+        "color": 1,
+        "breath": [
+          1,
+          1
+        ]
+      }
+    },
+    "lines": [
+      {
+        "text": "Başar Ersek",
+        "x": 820,
+        "y": 280,
+        "size": 118,
+        "weight": 800,
+        "spacing": -3,
+        "color": "ink",
+        "anchor": "middle"
+      },
+      {
+        "text": "Gameplay Engineer",
+        "x": 820,
+        "y": 366,
+        "size": 52,
+        "weight": 700,
+        "spacing": 0,
+        "color": "ink",
+        "anchor": "middle"
+      }
+    ],
+    "veil": {
+      "center": 820,
+      "reach": 680,
+      "strength": 0.48
+    }
+  },
+  "coffee": {
+    "width": 1640,
+    "height": 440,
+    "radius": 56,
+    "ratio": 2,
+    "moment": 16,
+    "background": {
+      "dark": "#050505",
+      "light": "#efece6"
+    },
+    "veil": {
+      "reach": 1100,
+      "strength": 0.6
+    },
+    "mug": {
+      "size": 520,
+      "view": 0.32,
+      "x": 1235,
+      "y": 238,
+      "field": "#c98a8a",
+      "tall": 1.12
+    },
+    "steam": {
+      "start": 0.285,
+      "cell": 5,
+      "rise": 112,
+      "sway": 12,
+      "shift": -22,
+      "puffs": [
+        {
+          "x": -64,
+          "width": 14,
+          "turns": 1,
+          "start": 0.0
+        },
+        {
+          "x": 0,
+          "width": 17,
+          "turns": 1,
+          "start": 2.1
+        },
+        {
+          "x": 64,
+          "width": 14,
+          "turns": 1,
+          "start": 4.0
+        }
+      ]
+    },
+    "acting": {
+      "start": 1.0,
+      "scenes": [
+        {
+          "face": "happy",
+          "wink": true,
+          "roll": -0.1,
+          "until": 2.0
+        },
+        {
+          "face": "squeeze",
+          "squash": 0.45,
+          "until": 3.8
+        },
+        {
+          "face": "sleep",
+          "pitch": 0.16,
+          "roll": 0.09,
+          "until": 6.0
+        },
+        {
+          "face": "laugh",
+          "pop": 1.1,
+          "shake": 0.04,
+          "until": 8.0
+        }
+      ]
+    },
+    "loop": {
+      "seconds": 8,
+      "fps": 30,
+      "turns": {
+        "flow": 0,
+        "color": 1,
+        "breath": [
+          1,
+          1
+        ]
+      }
+    },
+    "encoding": {
+      "quality": 62,
+      "speed": 6
+    },
+    "lines": [
+      {
+        "text": "Buy me a coffee",
+        "x": 92,
+        "y": 172,
+        "size": 100,
+        "weight": 800,
+        "spacing": -2.5,
+        "color": "ink"
+      },
+      {
+        "text": "If my work helps you, you can support it here",
+        "x": 97,
+        "y": 238,
+        "size": 32,
+        "weight": 500,
+        "spacing": 0,
+        "color": "soft"
+      }
+    ],
+    "pill": {
+      "text": "buymeacoffee.com/basarersek",
+      "x": 96,
+      "y": 290,
+      "height": 78,
+      "pad": 38,
+      "size": 30,
+      "fill": "#ffdd00",
+      "ink": "#0d0c22"
+    }
+  }
+}
